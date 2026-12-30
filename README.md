@@ -1,20 +1,20 @@
 # Partners response
 
 This repository contains the R scripts and accompanying data sets used to reproduce the analyses presented in the manuscript by Wojczulanis‑Jakubas et al., “Limited capacity for parental compensation
-under experimental handicap in a small Arctic alcid, the Little Auk,” currently *submitted to Behavioral Ecology*. The repository includes three
+under experimental handicap in a small Arctic seabird,” currently *submitted to Behavioral Ecology*. The repository includes three
 scripts, each corresponding to a specific research question addressed in the manuscript. Each script is paired with the relevant dataset(s), as
 indicated within the script documentation.
 
 **Question 1**: Does the provisioning effort of a parent change when its
 partner is experimentally burdened?\
-*Script:* FA_partners_feeding.R *Data:* nfeeds_chr1_df.rds
+*Script:* FA_final_during_deployment_Q1.R *Data:* nfeeds_chr1_df.rds
 
 **Question 2**: Do any behavioural effects persist after the burden is
-removed? *Script:* FA_partners_carryover.R *Data:* nfeeds_chr2_df.rds,
+removed? *Script:* FA_final_postremoval_and_carryover_Q2.R *Data:* nfeeds_chr2_df.rds,
 nfeeds_chr12_df.rds
 
 **Question 3:** Are there ecological limits that could constrain
-compensatory behaviour? *Script:* FA_partners_simulation.R *Data:*
+compensatory behaviour? *Script:* FA_provisining_simulation_Q3.R *Data:*
 activity_controls_chr1.rds
 
 ---
@@ -85,7 +85,7 @@ registered during early chick rearing period in control birds.
 
 *season* - year of the study
 
-*ringno* - bird identity\
+*ringno* - bird identity
 
 *behav_blocks* - distinguished activity (4 levels: foraging_flight,
 latency, nest, colony - see definitions in the manuscript)
